@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eid Greeting</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      text-align: center;
+      max-width: 420px;
+      width: 90%;
+    }
+
+    h1, h2 {
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    button {
+      background: #16a34a;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    #step2 button {
+      background: #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    
+    <div id="step1">
+      <h1>🌙 Eid Mubarak!</h1>
+      <p>May your Eid be filled with happiness, peace, and blessings.</p>
+      <button onclick="showStep(2)">Greet</button>
+    </div>
+
+    <div id="step2" class="hidden">
+      <h2>One important question...</h2>
+      <p>Where is my Eidi? 😄</p>
+      <button onclick="showStep(3)">Give Eidi</button>
+    </div>
+
+    <div id="step3" class="hidden">
+      <h2>Aww ❤️</h2>
+      <p>Your presence in my life is already the biggest Eidi for me. 💛</p>
+    </div>
+
+  </div>
+
+  <script>
+    function showStep(stepNumber) {
+      document.getElementById("step1").classList.add("hidden");
+      document.getElementById("step2").classList.add("hidden");
+      document.getElementById("step3").classList.add("hidden");
+
+      document.getElementById("step" + stepNumber).classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
